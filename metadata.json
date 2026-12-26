@@ -1,0 +1,6 @@
+{
+  "name": "Digital Lab - Virtual STEM Laboratory",
+  "description": "Offline-first 3D virtual science laboratory and multilingual AI tutor for WAEC, NECO, JAMB, and tertiary science students in Nigeria and West Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

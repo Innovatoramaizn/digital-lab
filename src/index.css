@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Lexend', system-ui, sans-serif;
+    --font-body: 'Noto Sans', system-ui, sans-serif;
+
+    --md-primary: #1F5FBF;
+    --md-on-primary: #FFFFFF;
+    --md-primary-container: #D8E6FF;
+    --md-on-primary-container: #001B3F;
+    --md-secondary: #00696B;
+    --md-secondary-container: #BDEBEC;
+    --md-tertiary: #7A5900;
+    --md-tertiary-container: #FFDF9E;
+    --md-surface: #FBF8FF;
+    --md-on-surface: #1B1B1F;
+    --md-surface-variant: #E1E2EC;
+    --md-outline: #74777F;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--md-surface);
+  color: var(--md-on-surface);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.graph-paper {
+  background-image: 
+    linear-gradient(to right, rgba(31, 95, 191, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(31, 95, 191, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom scrollbars for lab ledger and side panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4C6D0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #74777F;
+}
