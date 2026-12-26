@@ -1,0 +1,101 @@
+/* ---------- Tailwind V4 core ---------- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Custom design tokens ---------- */
+:root {
+  --brutal-dark: #0a0a0a;
+  --brutal-medium: #1f1f1f;
+  --brutal-light: #2a2a2a;
+  --brutal-accent: #e86c0e;
+
+  --morph-pink: #ffb3ba;
+  --morph-blue: #a1c4fd;
+  --morph-lavender: #e0e7ff;
+
+  --glass-bg: rgba(255, 255, 255, 0.18);
+  --glass-border: rgba(255, 255, 255, 0.3);
+}
+
+/* ---------- Neo‑Brutalism base ---------- */
+body {
+  font-family: 'Noto Sans', system-ui, sans-serif;
+  background: var(--brutal-dark);
+  color: #fff;
+}
+
+/* Neo‑morphism card – raised with twin shadows */
+.neo-card {
+  position: relative;
+  width: 100%;
+  padding: 1.25rem;
+  background: var(--morph-lavender);
+  backdrop-filter: saturate(180%) blur(10px);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    5px 5px 0 var(--brutal-dark),
+   -5px -5px 0 var(--brutal-light);
+  border-radius: 8px;
+}
+
+/* Glass‑morphism panel */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+/* ---------- Buttons ---------- */
+.btn-brutal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brutal-dark);
+  background: var(--brutal-accent);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.btn-brutal:focus-visible {
+  outline: 2px solid var(--morph-blue);
+  outline-offset: 2px;
+}
+.btn-brutal:hover {
+  transform: translateY(2px);
+  box-shadow: -4px -4px 0 var(--brutal-light);
+}
+.btn-brutal:active {
+  transform: translateY(4px);
+  box-shadow: inset 2px 2px 0 var(--brutal-dark);
+}
+
+/* ---------- Input ---------- */
+.input-neo {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.875rem;
+  color: var(--brutal-dark);
+  background: var(--brutal-light);
+  border: 1px solid var(--glass-border);
+  border-radius: 6px;
+  caret-color: var(--brutal-accent);
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: #74777F;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover { background: #a0a0a0; }

@@ -1,0 +1,6 @@
+{
+  "summary": "Comprehensive architecture and implementation plan for Digital Lab: an offline-first 3D virtual STEM laboratory tailored for West African secondary (WAEC/NECO/JAMB) and tertiary students, featuring dual-mode Three.js/2D canvas rendering with auto-fallback watchdog, volumetric calculation notebook, assessment quiz, and multilingual voice tutor (English, Pidgin, Yoruba, Hausa).",
+  "updatedAt": "2026-10-16T13:28:07.051464467Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
